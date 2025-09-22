@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reactor-mcp": {
+      "type": "http",
+      "url": "https://switchboard.staging.vetra.io/mcp"
+    }
+  }
+}
