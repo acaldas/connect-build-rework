@@ -15,13 +15,13 @@ export default defineConfig(({ mode }) => {
     packageJsonPath,
     packages: phConfig.packages ?? [],
     localPackage: viteConfigPath,
-  })
+  });
 
   const additionalViteConfig: UserConfig = {
     // add your own vite config here
-  }
+  };
 
   const config = mergeConfig(baseConnectViteConfig, additionalViteConfig);
 
   return config;
-}) 
+});
